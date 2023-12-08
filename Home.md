@@ -10,7 +10,7 @@ Provide a digital platform to help users book medical appointments and other rel
 - Medical Assistant/Clinic Manager
 - Business admin
 
-## Pages/Views
+## Page/View and Functionalities
 
 1. User
 - This is the top domain or main website, that offers various services
@@ -43,4 +43,9 @@ Provide a digital platform to help users book medical appointments and other rel
 - BA can see statistics dashboard ( # of doctors per clinic, # of appointments per clinic)
 
 
+### Design Guidelines
+- light weight design
+- responsive user interface
+- use domestic pictures/images (Indian users or doctors)
+- lighter colour themes ( preferably white/off-white background and contrasting colour - eg., shades of blue, or whichever fits)
 
