@@ -12,7 +12,7 @@ Provide a digital platform to help users book medical appointments and other rel
 
 ## Pages/Views
 
-1. User Page/View
+1. User
 - This is the top domain or main website, that offers various services
 - User can search/browse
 - New use can register (name, age, gender, phone, email, village/address, pin)
@@ -21,3 +21,25 @@ Provide a digital platform to help users book medical appointments and other rel
 - User can login (via phone number)
 - User can see past appointments
  
+2. Doctor
+- Doctor can see statistics dashboard ( # of appointments by date-time , # tele-calls vs. visits, etc)
+- Doctor can set availability ( start-date/time ~ end-date/time) for specific Clinic
+- Doctor can search patients
+- Doctor can write medical notes for patient
+- Doctor can browse past medical notes of patient
+
+3. Clinic Manager/ Medical Assistant (MA)
+- MA can register new doctor ( name, age, gender, specialisation, registration/license number, college(s)/degree(s)
+- MA can see doctor's availability, based on doctor's preference set by him/her -self
+- MA can schedule appointments, based on user/patients telephone requests
+- MA can issue a queue number/token to patients, sent via sms/email or phone call
+- MA can issue health passbook to new users (if user/patient does not have one)
+- MA can see statistics dashboard (# of appointments per doctor, # tele-calls vs. visits)
+
+4. Business Admin (BA)
+- BA can register new Clinic (name, owner's name, trade license no., address, office hours)
+- BA can register 1-2 medical assistants for Clinic
+- BA can see statistics dashboard ( # of doctors per clinic, # of appointments per clinic)
+
+
+
