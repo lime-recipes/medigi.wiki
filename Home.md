@@ -12,7 +12,7 @@ Provide a digital platform to help users book medical appointments and other rel
 
 _each role has respective login urls. examples below_
 
-_(https://qzx.com/user/login , https://qzx.com/doctor/login, https://qzx.com/manager/login_ 
+https://qzx.com/user/login , https://qzx.com/doctor/login, https://qzx.com/manager/login
 
 ## Page/View and Functionalities
 
