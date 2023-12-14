@@ -32,7 +32,7 @@ medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 - Doctor can see list his/her registered clinics
 - Doctor can set availability ( start-date/time ~ end-date/time) for specific Clinic, and 
 - Doctor can search patients
-- Doctor can write medical notes for patient
+- Doctor can write medical notes for patient ( _patient will have notes from previous visits_ )
 - Doctor can browse past medical notes of patient
 
 3. Clinic Manager/ Medical Assistant (MA)
