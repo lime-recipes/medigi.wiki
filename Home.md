@@ -28,8 +28,9 @@ medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 - User can see past appointments, after login
  
 2. Doctor
-- Doctor can see statistics dashboard ( # of appointments by date-time , # tele-calls vs. visits, etc)
-- Doctor can set availability ( start-date/time ~ end-date/time) for specific Clinic
+- Doctor can see statistics dashboard ( # of appointments by date-time , # tele-calls vs. visits, etc) , after login
+- Doctor can see list his/her registered clinics
+- Doctor can set availability ( start-date/time ~ end-date/time) for specific Clinic, and 
 - Doctor can search patients
 - Doctor can write medical notes for patient
 - Doctor can browse past medical notes of patient
