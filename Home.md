@@ -18,7 +18,7 @@ medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 ## Page/View and Functionalities
 
 1. User
-- This is the top domain or main website, that offers various services
+- This is the top domain or main website, that offers various services (e.g., appointments for medical visit, lab sample collection, tele consultation)
 - User can search/browse
 - User can see list of Clinics (tagged by PinCode or Village/Area name)
 - New use can register (name, age, gender, phone, email, village/address, pin)
