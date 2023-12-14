@@ -10,7 +10,8 @@ Provide a digital platform to help users book medical appointments and other rel
 - Medical Assistant/Clinic Manager: _Person who manages own/specific clinic/hospital. Note, person can have more than 1 clinic/hospital_
 - Business admin : _Person who manages all clinics/hospitals_
 
-_each role has respective login urls. examples below_
+### Notes:
+_Each role has respective login urls. examples below_
 
 medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 
