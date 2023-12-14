@@ -10,6 +10,9 @@ Provide a digital platform to help users book medical appointments and other rel
 - Medical Assistant/Clinic Manager
 - Business admin
 
+_each role has respective login urls. examples below_
+_(https://<domain>/user/login , https://<domain>/doctor/login, https://<domain>/manager/login_ 
+
 ## Page/View and Functionalities
 
 1. User
