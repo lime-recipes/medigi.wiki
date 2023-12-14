@@ -19,13 +19,13 @@ medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 
 1. User
 - This is the top domain or main website, that offers various services (e.g., appointments for medical visit, lab sample collection, tele consultation)
-- User can search/browse
+- User can search/browse Clinic, doctor (without login)
 - User can see list of Clinics (tagged by PinCode or Village/Area name)
-- New use can register (name, age, gender, phone, email, village/address, pin)
-- User can book appointments at a Clinic ( can choose doctor, date-time) and receive confirmation
+- New use can register/sign-up (name, age, gender, phone, email, village/address, pin)
+- User can book appointments at a Clinic ( can choose doctor, date-time) and receive confirmation, after login
 - User can book appointment by calling Clinic phone number
-- User can login (via phone number)
-- User can see past appointments
+- User can login (via phone number, or account number)
+- User can see past appointments, after login
  
 2. Doctor
 - Doctor can see statistics dashboard ( # of appointments by date-time , # tele-calls vs. visits, etc)
