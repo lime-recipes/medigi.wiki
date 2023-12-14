@@ -33,7 +33,7 @@ Provide a digital platform to help users book medical appointments and other rel
 - MA can register new doctor ( name, age, gender, specialisation, registration/license number, college(s)/degree(s)
 - MA can see doctor's availability, based on doctor's preference set by him/her -self
 - MA can schedule appointments, based on user/patients telephone requests
-- MA can issue a queue number/token to patients, sent via sms/email or phone call
+- System would issue/generate a queue number/token to patients, and send via sms/email or phone call
 - MA can issue health passbook to new users (if user/patient does not have one)
 - MA can see statistics dashboard (# of appointments per doctor, # tele-calls vs. visits)
 
