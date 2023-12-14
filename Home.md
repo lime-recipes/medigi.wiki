@@ -5,14 +5,14 @@ Welcome to the medigi wiki!
 Provide a digital platform to help users book medical appointments and other related services (tests, sample collection) for primary healthcare
 
 ## Roles/Actors
-- Doctor
-- User
-- Medical Assistant/Clinic Manager
-- Business admin
+- Doctor : _Medical practitioner_
+- User: _Person seeking medical consultation, a patient_
+- Medical Assistant/Clinic Manager: _Person who manages own/specific clinic/hospital. Note, person can have more than 1 clinic/hospital_
+- Business admin : _Person who manages all clinics/hospitals_
 
 _each role has respective login urls. examples below_
 
-https://qzx.com/user/login , https://qzx.com/doctor/login, https://qzx.com/manager/login
+medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 
 ## Page/View and Functionalities
 
