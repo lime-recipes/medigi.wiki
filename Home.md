@@ -12,8 +12,7 @@ Provide a digital platform to help users book medical appointments and other rel
 
 >[!IMPORTANT]
 >Each role has respective login urls. examples below
-
-medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
+>medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 
 ## Page/View and Functionalities
 
