@@ -56,6 +56,7 @@ Provide a digital platform to help users book medical appointments and other rel
 ### Design Guidelines
 - light weight design
 - responsive user interface
-- use domestic pictures/images (Indian users or doctors)
 - lighter colour themes ( preferably white/off-white background and contrasting colour - eg., shades of blue, or whichever fits)
+>[!TIP]
+>use domestic pictures/images/photos of persons (users, agents or doctors)
 
