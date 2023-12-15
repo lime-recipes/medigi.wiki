@@ -5,6 +5,7 @@ Welcome to the medigi wiki!
 Provide a digital platform to help users book medical appointments and other related services (tests, sample collection) for primary healthcare
 
 ## Roles/Actors
+| Role | Description |
 - Doctor : _Medical practitioner_
 - User: _Person seeking medical consultation, a patient_
 - Medical Assistant/Clinic Manager: _Person who manages own/specific clinic/hospital. Note, person can have more than 1 clinic/hospital_
