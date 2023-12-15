@@ -28,6 +28,7 @@ Provide a digital platform to help users book medical appointments and other rel
 - User can book appointments at a Clinic ( can choose doctor, date-time) and receive confirmation, after login
 - User can also book appointment by calling Clinic phone number
 - User can see past appointments, after login
+
  
 **2. Doctor**
 - Doctor can see statistics dashboard ( # of appointments by date-time , # tele-calls vs. visits, etc) , after login
@@ -36,6 +37,8 @@ Provide a digital platform to help users book medical appointments and other rel
 - Doctor can search patients
 - Doctor can write medical notes for patient ( _patient will have notes from previous visits_ )
 - Doctor can browse past medical notes of patient
+>[!NOTE]
+> A doctor can be associated with multiple clinic(s)/hospital(s)
 
 **3. Clinic Manager/ Medical Assistant (MA)**
 - MA can login
@@ -45,6 +48,8 @@ Provide a digital platform to help users book medical appointments and other rel
 - MA can schedule appointments, based on user/patients telephone requests
 - System would issue/generate a queue number/token for each patient, once appointment is submitted, and send via sms/email or phone call
 - MA can issue health passbook to new users (if user/patient does not have one)
+>[!NOTE]
+> Clinic Manager can own multiple clinics
 
 
 **4. Business Admin (BA)**
