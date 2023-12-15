@@ -36,17 +36,21 @@ medigi.com/user/login , medigi.com/doctor/login, medigi.com/manager/login
 - Doctor can browse past medical notes of patient
 
 3. Clinic Manager/ Medical Assistant (MA)
+- MA can login
+- MA can see statistics dashboard (# of appointments per doctor, # tele-calls vs. visits) on landing page, after login
 - MA can register new doctor ( name, age, gender, specialisation, registration/license number, college(s)/degree(s)
 - MA can see doctor's availability, based on doctor's preference set by him/her -self. The page/UI will present list of doctors' availability
 - MA can schedule appointments, based on user/patients telephone requests
 - System would issue/generate a queue number/token for each patient, once appointment is submitted, and send via sms/email or phone call
 - MA can issue health passbook to new users (if user/patient does not have one)
-- MA can see statistics dashboard (# of appointments per doctor, # tele-calls vs. visits)
+
 
 4. Business Admin (BA)
+- BA can login
+- BA can see statistics dashboard ( # of doctors per clinic, # of appointments per clinic) on landing page, after login
 - BA can register new Clinic (name, owner's name, trade license no., address, office hours)
 - BA can register 1-2 medical assistants for Clinic
-- BA can see statistics dashboard ( # of doctors per clinic, # of appointments per clinic)
+
 
 
 ### Design Guidelines
