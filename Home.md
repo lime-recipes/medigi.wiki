@@ -7,10 +7,10 @@ Provide a digital platform to help users book medical appointments and other rel
 ## Roles/Actors
 | Role | Description |
 | --- | --- |
-|Doctor | Medical practitioner |
+|Doctor | Person qualified/accredited as Medical practitioner, |
 |User | Person seeking medical consultation, a patient |
-|Medical Assistant/Clinic Manager | Person who manages own/specific clinic/hospital. Note, person can have more than 1 clinic/hospital|
-|Business admin |Person who manages all clinics/hospitals |
+|Medical Assistant/Clinic Manager | Person who manages his/her clinic(s)/hospital(s)|
+|Business admin | Person who manages all clinics/hospitals |
 
 >[!IMPORTANT]
 >Each role has respective login urls. examples below
