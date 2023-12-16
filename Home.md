@@ -21,8 +21,8 @@ Provide a digital platform to help users book medical appointments and other rel
 
 **1. User**
 - This is the top domain or main website, that offers various services (e.g., appointments for medical visit, lab sample collection, tele consultation)
-- User can search/browse Clinic, doctor (without login)
-- New use can register/sign-up (name, age, gender, phone, email, village/address, pin)
+- User can search/browse desired clinic, doctor (without login)
+- New use can register/sign-up (name, age, gender, phone, email, village/address, pinched)
 - User can login (via phone number, or account number)
 - User can see list of Clinics (tagged by pin-code or Village/Area name), after login
 - User can book appointments at a Clinic ( can choose doctor, date-time) and receive confirmation, after login
