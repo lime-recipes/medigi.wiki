@@ -20,7 +20,7 @@ Provide a digital platform to help users book medical appointments and other rel
 ## Page/View and Functionalities
 
 **1. User**
-- User visits top domain main website, that offers various services (e.g., appointments for medical visit, lab sample collection, tele consultation)
+- User visits top domain main website, see offers various services (e.g., appointments for medical visit, lab sample collection, tele consultation)
 - User can search/browse desired clinic, doctor (without login)
 - New use can register/sign-up (name, age, gender, phone, email, village/address, pinched)
 - User can login (via phone number, or account number)
